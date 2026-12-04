@@ -3,3 +3,11 @@ node_modules/
 .github_repo
 .env
 .env.*
+.grok/
+.vercel/
+artifacts/
+screenshots/
+AGENTS.md
+.node_modules.lock
+dist/
+.output/

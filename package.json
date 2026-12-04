@@ -1,5 +1,6 @@
 {
-  "name": "app-builder-workspace",
+  "name": "ai-job-search",
+  "description": "A local-first job-search desk that scores a posting before it writes, and does not invent experience.",
   "private": true,
   "sideEffects": false,
   "type": "module",
