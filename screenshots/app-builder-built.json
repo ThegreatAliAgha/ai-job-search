@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/?view=ats",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "AI Job Search",
+      "hasCanvas": false,
+      "bodyTextLen": 5041,
+      "bodyTextHash": "7e6cb71d2578f5d71623eeb59b30e0dbd46dfa8457c786876e3228142859a393",
+      "bodyTextPrefix": "AI Job Search No profile yet Pipeline Setup Scrape Rank Apply In",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "AI Job Search",
+      "hasCanvas": false,
+      "bodyTextLen": 4978,
+      "bodyTextHash": "475eb6b23c372c1e5fcf5d2b916159a66a4520811189a5e56d464da6d7cdd224",
+      "bodyTextPrefix": "AI Job Search Pipeline Setup Scrape Rank Apply Interview Outcome",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
