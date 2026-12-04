@@ -1,0 +1,4 @@
+# The product is TypeScript. The lockfile and the local runtime scripts are not.
+package-lock.json linguist-generated
+scripts/** linguist-vendored
+public/__grok/** linguist-generated

@@ -52,3 +52,7 @@ npm run build
 - Do not invent employers, titles, dates, degrees, tools, metrics, or languages.
 - If a required language is missing, the gate rejects the posting. A level that is merely short of the ask is a flag, and the call is yours.
 - Do not invent company facts. If a number is not in the posting or the profile, it is not a fact.
+
+## License
+
+[MIT](LICENSE)
